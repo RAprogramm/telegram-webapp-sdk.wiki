@@ -18,10 +18,10 @@ A type-safe, ergonomic Rust wrapper for the [Telegram Web Apps JavaScript API](h
 
 ## Quick Links
 
-- [Getting Started](Getting-Started) - Installation and first steps
-- [Architecture](Architecture) - How the SDK works
-- [Common Patterns](Common-Patterns) - Examples and best practices
-- [Production Best Practices](Production-Best-Practices) - Deploy with confidence
+- [1. Introduction](1.-Introduction) - What is the SDK and how it works
+- [2. Installation & Setup](2.-Installation-&-Setup) - Get started with professional project setup
+- [3. Core Concepts](3.-Core-Concepts) - Understand initialization, context, and types
+- [10. Demo & Examples Deep Dive](10.-Demo-&-Examples-Deep-Dive) - Complete guide to demo and examples with detailed local installation
 
 ## Key Features
 

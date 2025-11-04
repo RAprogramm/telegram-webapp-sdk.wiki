@@ -11,6 +11,7 @@
 - [7. Common Patterns](7.-Common-Patterns)
 - [8. Production Guide](8.-Production-Guide)
 - [9. Testing](9.-Testing)
+- [10. Demo & Examples Deep Dive](10.-Demo-&-Examples-Deep-Dive)
 
 ### External Links
 - [Crates.io](https://crates.io/crates/telegram-webapp-sdk)
