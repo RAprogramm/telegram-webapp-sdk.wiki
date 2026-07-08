@@ -1,21 +1,43 @@
-## Navigation
+## 🌐 Language
 
-### Tutorial
-- [Home](Home)
-- [1. Introduction](1.-Introduction)
-- [2. Installation & Setup](2.-Installation-&-Setup)
-- [3. Core Concepts](3.-Core-Concepts)
-- [4. Yew Integration](4.-Yew-Integration)
-- [5. Leptos Integration](5.-Leptos-Integration)
-- [6. API Reference](6.-API-Reference)
-- [7. Common Patterns](7.-Common-Patterns)
-- [8. Production Guide](8.-Production-Guide)
-- [9. Testing](9.-Testing)
-- [10. Demo & Examples Deep Dive](10.-Demo-&-Examples-Deep-Dive)
+[🇬🇧 English](https://github.com/RAprogramm/telegram-webapp-sdk/wiki/Home-en) | [🇷🇺 Русский](https://github.com/RAprogramm/telegram-webapp-sdk/wiki/Главная)
 
-### External Links
-- [Crates.io](https://crates.io/crates/telegram-webapp-sdk)
+---
+
+## 🇬🇧 English
+
+**[Home](https://github.com/RAprogramm/telegram-webapp-sdk/wiki/Home-en)**
+
+**Getting Started**
+- [Installation](https://github.com/RAprogramm/telegram-webapp-sdk/wiki/Installation-en)
+- [Quick Start](https://github.com/RAprogramm/telegram-webapp-sdk/wiki/Quick-Start-en)
+
+**Guide**
+- [WebApp API](https://github.com/RAprogramm/telegram-webapp-sdk/wiki/WebApp-API-en)
+- [Framework Integration](https://github.com/RAprogramm/telegram-webapp-sdk/wiki/Framework-Integration-en)
+- [Mock & Testing](https://github.com/RAprogramm/telegram-webapp-sdk/wiki/Testing-en)
+- [Examples](https://github.com/RAprogramm/telegram-webapp-sdk/wiki/Examples-en)
+
+---
+
+## 🇷🇺 Русский
+
+**[Главная](https://github.com/RAprogramm/telegram-webapp-sdk/wiki/Главная)**
+
+**Начало работы**
+- [Установка](https://github.com/RAprogramm/telegram-webapp-sdk/wiki/Установка)
+- [Быстрый старт](https://github.com/RAprogramm/telegram-webapp-sdk/wiki/Быстрый-старт)
+
+**Руководство**
+- [WebApp API](https://github.com/RAprogramm/telegram-webapp-sdk/wiki/WebApp-API-ru)
+- [Интеграция с фреймворками](https://github.com/RAprogramm/telegram-webapp-sdk/wiki/Интеграция)
+- [Мок и тестирование](https://github.com/RAprogramm/telegram-webapp-sdk/wiki/Тестирование)
+- [Примеры](https://github.com/RAprogramm/telegram-webapp-sdk/wiki/Примеры)
+
+---
+
+## 📚 Reference
+
 - [API Docs](https://docs.rs/telegram-webapp-sdk)
+- [Crates.io](https://crates.io/crates/telegram-webapp-sdk)
 - [GitHub](https://github.com/RAprogramm/telegram-webapp-sdk)
-- [Changelog](https://github.com/RAprogramm/telegram-webapp-sdk/blob/main/CHANGELOG.md)
-- [Issues](https://github.com/RAprogramm/telegram-webapp-sdk/issues)
